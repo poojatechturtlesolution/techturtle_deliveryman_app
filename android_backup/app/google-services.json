@@ -1,0 +1,143 @@
+{
+  "project_info": {
+    "project_number": "1011515044108",
+    "firebase_url": "https://techturtle-vr-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "techturtle-vr",
+    "storage_bucket": "techturtle-vr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011515044108:android:e7bb03ad81df32b5ced929",
+        "android_client_info": {
+          "package_name": "com.techturtle.vr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011515044108-qc5e437psd553ul0bbaf0ld5gpafg8ot.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.techturtle.vr",
+            "certificate_hash": "4dfd8bcd3d2d0957d024eb3eb0e6f1c94e28381b"
+          }
+        },
+        {
+          "client_id": "1011515044108-7nqvtenudemalj9ca63va014imira5j6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaWj7AJYueGL7DoLY6KpWmkrT5W2oDvyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011515044108-7nqvtenudemalj9ca63va014imira5j6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1011515044108-vlprm29rq5eccb53hq2ubk8nnn57hhai.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.techturtle.vr"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011515044108:android:bb12ef69e740ad4bced929",
+        "android_client_info": {
+          "package_name": "com.techturtledelivery.vr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011515044108-54s7lc3mb10h67jb6r4sv618is3r3urs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.techturtledelivery.vr",
+            "certificate_hash": "4dfd8bcd3d2d0957d024eb3eb0e6f1c94e28381b"
+          }
+        },
+        {
+          "client_id": "1011515044108-7nqvtenudemalj9ca63va014imira5j6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaWj7AJYueGL7DoLY6KpWmkrT5W2oDvyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011515044108-7nqvtenudemalj9ca63va014imira5j6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1011515044108-vlprm29rq5eccb53hq2ubk8nnn57hhai.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.techturtle.vr"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011515044108:android:b23cb746ecc55b43ced929",
+        "android_client_info": {
+          "package_name": "com.techturtlevendor.vr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011515044108-dgij1s0eonjej86h5cuscae8scr5nrp4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.techturtlevendor.vr",
+            "certificate_hash": "4dfd8bcd3d2d0957d024eb3eb0e6f1c94e28381b"
+          }
+        },
+        {
+          "client_id": "1011515044108-7nqvtenudemalj9ca63va014imira5j6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaWj7AJYueGL7DoLY6KpWmkrT5W2oDvyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011515044108-7nqvtenudemalj9ca63va014imira5j6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1011515044108-vlprm29rq5eccb53hq2ubk8nnn57hhai.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.techturtle.vr"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
